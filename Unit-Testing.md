@@ -37,4 +37,3 @@ logic of the module.
 [Writing testable code](https://www.toptal.com/qa/how-to-write-testable-code-and-why-it-matters)  
 This is a nice guide on writing clean, testable, and maintainable code, as well
 as writing good tests to go along with it
-Welcome to the resources wiki!
